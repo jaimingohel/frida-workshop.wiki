@@ -35,10 +35,10 @@ unxz frida-server.xz
 Now, let's get it running on your device:
 
 ```bash
-$ adb root # might be required
-$ adb push frida-server /data/local/tmp/
-$ adb shell "chmod 755 /data/local/tmp/frida-server"
-$ adb shell "/data/local/tmp/frida-server &"
+adb root # might be required
+adb push frida-server /data/local/tmp/
+adb shell "chmod 755 /data/local/tmp/frida-server"
+adb shell "/data/local/tmp/frida-server &"
 ```
 
 Some apps might be able to detect the frida-server location. Renaming the
@@ -53,7 +53,7 @@ shell.
 Now, on your desktop it’s time to make sure the basics are working. Run:
 
 ```bash
-$ frida-ps -U
+frida-ps -U
 ```
 
 This should give you a process list along the lines of:
