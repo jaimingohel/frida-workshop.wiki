@@ -4,7 +4,7 @@ Before you get started, you will need to make sure you have the following prereq
 
 * A computer running macOS, Linux, or Windows
 * A device running Android 10.0 or newer, or an emulator running Android 10.0 or newer
-* The Frida Python package installed on your computer (`pip3 install frida`)
+* The Frida Python package installed on your computer (`pip3 install frida-tools`)
 * [Android Debug Bridge (adb)](https://developer.android.com/tools/adb)
 * [jadx-gui](https://github.com/skylot/jadx)
 
