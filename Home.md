@@ -1,4 +1,4 @@
-## Welcome to the FIRDA workshop!
+## Welcome to the FRIDA workshop!
 
 This training is designed for individuals who wish to initiate their journey into mobile app instrumentation, particularly for Android applications. Upon completion of this training, participants should be proficient in the following skills: enumerating loaded classes with Frida, listing methods and properties of a class, hooking the target function, dumping function parameters, manipulating instances, modifying parameter values, and altering function behavior.
 
