@@ -7,9 +7,9 @@ Throughout the training, we will guide attendees through the dynamic instrumenta
 ## Tools and Setup
 
 1. **Laptop with Necessary Tools Pre-installed**
-   - **FRIDA**: Install FRIDA https://frida.re/docs/installation/
-   - **ADB (Android Debug Bridge)**: Set up and properly configured
    - **Python Environment**: Python 3.x with pip installed
+   - **ADB (Android Debug Bridge)**: Set up and properly configured
+   - **FRIDA-CLIENT**: Install FRIDA https://frida.re/docs/installation/
    - **Text Editor**: e.g. Sublime Text
    - **jadx-gui**: [Download Link](https://github.com/skylot/jadx)
 
