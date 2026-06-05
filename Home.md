@@ -6,7 +6,7 @@ Throughout the training, we will guide attendees through the dynamic instrumenta
 
 ## Tools and Setup
 
-1. **Laptop with Necessary Tools Pre-installed**
+1. **Laptop/PC with Necessary Tools Pre-installed**
    - **Python Environment**: Python 3.x with pip installed
    - **ADB (Android Debug Bridge)**: Set up and properly configured
    - **FRIDA-CLIENT**: Install FRIDA https://frida.re/docs/installation/
