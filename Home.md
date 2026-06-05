@@ -15,7 +15,7 @@ Throughout the training, we will guide attendees through the dynamic instrumenta
 
 2. **Rooted or Debuggable Android Device/Emulator**
    - Device with root access or a test emulator ([genymotion](https://www.genymotion.com/)) configured for instrumentation.
-   - OS: Android 10
+   - OS: Android 10 or upto 12
 
 3. **Network Proxy Tool**
    - Tools like Burp Suite or Fiddler for monitoring API traffic.
